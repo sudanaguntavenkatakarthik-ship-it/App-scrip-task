@@ -2,23 +2,23 @@ import type { Metadata } from "next";
 import "../styles/globals.css";
 
 export const metadata: Metadata = {
-  title: "METTĀ | Discover Women's Fashion – Clothing, Jewellery & Accessories",
+  title: "ELSE | Discover Women's Fashion – Clothing, Jewellery & Accessories",
   description:
-    "Explore curated women's fashion at METTĀ — shop dresses, tops, jewellery, and accessories with refined filters and free worldwide shipping on orders over $100.",
+    "Explore curated women's fashion at ELSE — shop dresses, tops, jewellery, and accessories with refined filters and free worldwide shipping on orders over $100.",
   keywords:
-    "women's fashion, clothing, jewellery, accessories, dresses, tops, curated fashion, METTĀ",
-  authors: [{ name: "METTĀ Fashion" }],
+    "women's fashion, clothing, jewellery, accessories, dresses, tops, curated fashion, ELSE",
+  authors: [{ name: "ELSE Fashion" }],
   openGraph: {
-    title: "METTĀ | Discover Women's Fashion",
+    title: "ELSE | Discover Women's Fashion",
     description:
       "Curated women's fashion — clothing, jewellery, and accessories with worldwide delivery.",
     type: "website",
     locale: "en_US",
-    siteName: "METTĀ",
+    siteName: "ELSE",
   },
   twitter: {
     card: "summary_large_image",
-    title: "METTĀ | Discover Women's Fashion",
+    title: "ELSE | Discover Women's Fashion",
     description:
       "Curated women's fashion — clothing, jewellery, and accessories.",
   },
