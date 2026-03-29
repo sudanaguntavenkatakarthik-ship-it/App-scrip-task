@@ -30,7 +30,7 @@ export default function Header() {
           {/* Logo */}
           <div className={styles.logoWrap}>
             <a href="/" aria-label="METTĀ Home" className={styles.logoLink}>
-              <span className={styles.logoText}>METTĀ</span>
+              <span className={styles.logoText}>ELSE</span>
               <span className={styles.logoSub}>YOU DESERVE IT</span>
             </a>
           </div>

@@ -8,7 +8,7 @@ export default function Footer() {
         <div className={styles.top}>
           {/* Brand */}
           <div className={styles.brand}>
-            <span className={styles.brandLogo}>METTĀ</span>
+            <span className={styles.brandLogo}>ELSE</span>
             <p className={styles.brandTagline}>
               Curated fashion for the modern woman. <br />
               Thoughtfully sourced, beautifully crafted.
@@ -88,7 +88,7 @@ export default function Footer() {
         {/* Bottom row */}
         <div className={styles.bottom}>
           <p className={styles.copy}>
-            © {new Date().getFullYear()} METTĀ. All rights reserved.
+            © {new Date().getFullYear()} ELSE. All rights reserved.
           </p>
           <div className={styles.legal}>
             {["Privacy Policy", "Terms of Service", "Cookie Policy"].map((item) => (
